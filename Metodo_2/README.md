@@ -14,8 +14,8 @@ Modificar el código de acuerdo al proyecto (agregar funciones, cambiar lógica,
 
 Obligatorias las sentencias:  #include "ota_web.h" y las llamadas setupOTA() / handleOTA()
 
-Compilas el .bin
+Compilar el .bin (En IDE de arduino sketch->export compiled binary y queda en la carpeta del programa)
 
-Lo subes por web
+Subir por web
 
 El nuevo firmware también tiene el servidor web OTA
