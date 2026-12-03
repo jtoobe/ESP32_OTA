@@ -9,6 +9,8 @@ void setup() {
 
 void loop() {
   handleOTA();
+  // Tu codigo aqui
   Serial.println("Hola v1");
   delay(2000);
+ // Fin de tu codigo
 }
